@@ -55,7 +55,3 @@ The log uses 1011 of the 1024 available bytes, and a compile-time assertion reje
 ![Serial Monitor showing exported attendance records, one column per user](resources/attendance_interface.jpg)
 
 Each column is a user and each row a record, formatted as `T->HH:MM:SS D->DD/MM/YYYY`; dashes mark empty slots. This capture is from an earlier firmware version with 30 rows. Its invalid dates came from an EEPROM overflow that the current layout eliminates.
-
-## Image credits
-
-Circuit diagram: [How2Electronics](https://how2electronics.com). R307 pinout: [CIRCUITSTATE](https://www.circuitstate.com) / vishnumaiea.in.
