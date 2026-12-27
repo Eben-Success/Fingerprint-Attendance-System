@@ -1,6 +1,6 @@
 # Fingerprint Attendance System
 
-Standalone biometric attendance logger for the Arduino Uno (ATmega328P). An optical fingerprint sensor identifies the user, a DS3231 real-time clock supplies the timestamp, and each record is written to on-chip EEPROM, so the log survives power loss. Records are exported over USB serial.
+Biometric attendance logger for the Arduino Uno (ATmega328P). An optical fingerprint sensor identifies the user, a DS3231 real-time clock supplies the timestamp, and each record is written to on-chip EEPROM, so the log survives power loss. Records are exported over USB serial.
 
 ## Circuit
 
